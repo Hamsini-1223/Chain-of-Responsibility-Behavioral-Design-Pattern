@@ -1,14 +1,13 @@
 {
-  "name": "chain-of-responsibility-support-system",
+  "name": "support-system",
   "version": "1.0.0",
-  "description": "Simple Chain of Responsibility pattern implementation using TypeScript",
-  "main": "main.js",
+  "description": "Chain of Responsibility pattern implementation for support ticket system",
+  "main": "dist/main.js",
   "scripts": {
-    "build": "tsc *.ts",
-    "start": "node main.js",
-    "demo": "node demo.js",
-    "dev": "tsc *.ts && node main.js",
-    "clean": "rm -f *.js"
+    "build": "tsc",
+    "start": "tsc && node dist/main.js",
+    "demo": "tsc && node dist/demo.js",
+    "clean": "rm -rf dist"
   },
   "keywords": [
     "design-patterns",
@@ -16,7 +15,6 @@
     "typescript",
     "support-system"
   ],
-  "author": "Your Name",
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.0.0",
